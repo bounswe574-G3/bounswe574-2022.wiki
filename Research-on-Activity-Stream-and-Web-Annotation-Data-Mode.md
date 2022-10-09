@@ -104,5 +104,5 @@ Alice has written a post that makes a comment about a particular web page. Her c
   `"body": "http://example.org/post1", (post)`
   `"target": "http://example.com/page1" (web page)`
 `}`
-[Source](https: //www.w3.org/TR/annotation-model/)
+[Source](https://www.w3.org/TR/annotation-model/)
 
