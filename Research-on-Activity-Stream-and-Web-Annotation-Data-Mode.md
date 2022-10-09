@@ -43,13 +43,13 @@ Readers write comments on what the authors write. However, before the web annota
 
 ## Usage Cases
 With the W3C model, these problems have been solved and standards have been developed. Web annotation is used for the following purposes.
-## Adding and monitoring 3rd party comments
-## Information sharing and filtering
-## Semantic tagging of content
-## Enriched search
-## Identification of common areas of interest
-## Content enrichment
-## can help in building an ecosystem for fact checking in order to prevent fake news.
+* Adding and monitoring 3rd party comments
+* Information sharing and filtering
+* Semantic tagging of content
+* Enriched search
+* Identification of common areas of interest
+* Content enrichment
+* can help in building an ecosystem for fact checking in order to prevent fake news.
 The most prominent usage area is online collaboration. Some examples are as follows.
 * **Kami**: Kami provide users with the essential tools to create an engaging and collaborative learning environment. Students can annotate on eBooks, publisher-supplied PDFs, worksheets and more. Students can easily complete tasks and save files with Kami’s Learning Management Systems integration. Teachers can markup, discuss and provide feedback using Kami’s text, audio, and video annotation tools. These collaborative tools encourage active, real-time participation in the classroom. [Source](https://www.kamiapp.com/)
 
