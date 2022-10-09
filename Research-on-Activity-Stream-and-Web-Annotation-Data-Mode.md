@@ -50,7 +50,8 @@ With the W3C model, these problems have been solved and standards have been deve
 * Identification of common areas of interest
 * Content enrichment
 * can help in building an ecosystem for fact checking in order to prevent fake news.
-The most prominent usage area is online collaboration. Some examples are as follows.
+The most prominent usage area is online collaboration. 
+Some examples are as follows.
 * **Kami**: Kami provide users with the essential tools to create an engaging and collaborative learning environment. Students can annotate on eBooks, publisher-supplied PDFs, worksheets and more. Students can easily complete tasks and save files with Kami’s Learning Management Systems integration. Teachers can markup, discuss and provide feedback using Kami’s text, audio, and video annotation tools. These collaborative tools encourage active, real-time participation in the classroom. [Source](https://www.kamiapp.com/)
 
 * **Genius**: Genius is the ultimate source of music knowledge, created by scholars/members from around the world, who share facts and insight about the songs and artists they love. Members get their own profile page and the ability to follow other scholars and artists. Once you have an account, you can start adding knowledge and earning Genius IQ (the points you earn by adding knowledge, Every scholar has a total IQ number next to their name that represents how knowledgeable they are.) Members can post content, add annotations, make a suggestion or propose an edit, ask or answer a question with Q&A. Community can review annotations & edits, upvotes & pyongs, follow people, create forums, direct message any user, and publish community rules. Also platform assigned different roles to the content writers according to their contribution. [Source](https://genius.com/Genius-how-genius-works-annotated)
