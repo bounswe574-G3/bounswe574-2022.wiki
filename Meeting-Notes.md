@@ -12,4 +12,18 @@ Next Actions:
 > 1. All group members will examine their previous repos and projects. The group will decide if the new project will be developed based on an existing project or start over from scratch.
 > 2. The requirement list will be finalized. 
 
+# Meeting Note - 2
+
+TO DO's:
+
+Mustafa's SWE573 project is selected and the new project will be built on this existing one. The website will be improved and new features will be added. These new features are discussed and each team member is responsible for creating a use case diagram, finalizing requirements and development for this specific assigned feature. 
+
+> 1. Creating a content relation structure: **Aydos**
+> 2. User badge logic: **Bora**
+> 3. User interaction and learning step relation structure: **Mustafa**
+> 4. Activity stream (Newsfeed) structure: **Samet**
+> 5. Quizzes pages: **Erdem**
+
+Use case diagrams will be prepared before the next lesson. 
+
 
