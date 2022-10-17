@@ -16,3 +16,13 @@
 <b><i>Scenario</i></b>: Mary is a philosophy teacher in an university. She likes to participate and contribute in learning spaces. She is an expert of modern philosophy. However, she knows that before reading modern philosophers, learning ancient greek ones is necessity. Therefore, she wants to display this knowledge in the learning space for newcomers because they ask lots of questions related to this topic which blocks quality questions. Also, she will be happy if she can show that a relationship between contents is a must or nice to have depending on the contents.
 </td></tr>
 </table>
+
+<table>
+<tr><td>
+<b><i>Scenario for Adding Comment to Messages</i></b>
+</td></tr>
+<tr><td>
+<b><i>Scenario</i></b>: Ayşe sets up a Learning Space to make homemade yogurt. Ayşe by clicking “Send Message”, a new window opens and Ayşe fill the title, content and select the space that she wants to send the message. Ayşe Learning Space titled “How to make delicious homemade yoghurt?” and content “No special heirloom yogurt cultures or fancy incubating equipment required. You could even make a batch tonight and have homemade yogurt for breakfast by tomorrow morning”. While establishing Space, he adds Zeynep and Elif as members.
+Zeynep send a message to Discussion Board with content as "I've been making yogurt at home for a long time?". Elif, on the other hand, leaves a comment as "Great!" under Zeynep's message.
+</td></tr>
+</table>
