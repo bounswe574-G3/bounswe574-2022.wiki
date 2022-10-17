@@ -26,3 +26,15 @@
 Zeynep send a message to Discussion Board with content as "I've been making yogurt at home for a long time?". Elif, on the other hand, leaves a comment as "Great!" under Zeynep's message.
 </td></tr>
 </table>
+
+<table>
+<tr><td>
+<b><i>Scenario for Content Relations</i></b>
+</td></tr>
+<tr><td>
+<b><i>Scenario</i></b>: Zeynep creates the first Learning Step by clicking the "Add a Step" button and selecting the title, content and attachment in the window that opens. As the Learning Step 1, Zeynep selects a picture with "Doings" in the title, "doings for making yogurt" in the content, and the “doings” as an attachment. Since there is sourdough among these doings, he wants to add a term with the “Add a term button” in the dictionary to explain it.
+In the window opened by clicking the “Add a term” button, “sourdough” is written in the term part and “Yogurt sourdough starter is a live culture made by fermenting milk, yogurt, and flour” in the explanation part. Relationship is established with the relevant Learning Step by selecting the associated Learning Step title.
+Later, while looking at the terms in the dictionary, Elif sees the term sourdough. After reading the explanation, he clicks on the Learning Step title next to it and opens the attachment in the relevant Step and looks at the picture of the sourdough.
+</td></tr>
+</table>
+
