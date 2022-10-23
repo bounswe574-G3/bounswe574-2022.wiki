@@ -13,7 +13,7 @@
 <b><i>Actor</i></b>: Mary
 </td></tr>
 <tr><td>
-<b><i>Scenario</i></b>: Mary is a philosophy teacher in an university. She likes to participate and contribute in learning spaces. She is an expert of modern philosophy. However, she knows that before reading modern philosophers, learning ancient greek ones is necessity. Therefore, she wants to display this knowledge in the learning space for newcomers because they ask lots of questions related to this topic which blocks quality questions. Also, she will be happy if she can show that a relationship between contents is a must or nice to have depending on the contents.
+<b><i>Scenario</i></b>: Mary is an UI/UX desıgner with more than 10 years professional experience. She likes to participate and contribute in learning spaces. She is an expert in product design thinking. However, she knows that before learning design thinking, knowing typography is necessary. Therefore, she wants to display this knowledge in the learning space for newcomers because they ask lots of questions related to this topic which blocks quality questions. Also, she will be happy if she can show that a relationship between contents is a must or nice to have depending on the contents.
 </td></tr>
 </table>
 
