@@ -26,4 +26,13 @@ Mustafa's SWE573 project is selected and the new project will be built on this e
 
 Use case diagrams will be prepared before the next lesson. 
 
+# Meeting Note - 3 
 
+The following issues were discussed and resolved at the meeting.
+> 1. Each group member will prepare mock-ups related to the subject to be developed.
+> 2. Each group member will write the areas of interest of the names they have mentioned in their scenarios.
+> 3. Each group member will reread the W3C annotations and activity stream documents.
+
+Next Actions:
+
+> 1. The requirement list will be prepared according to the scenarios and mockups. 
