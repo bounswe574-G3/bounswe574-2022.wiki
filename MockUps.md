@@ -15,3 +15,15 @@
 ![image](https://user-images.githubusercontent.com/32308526/197410155-45bc21a1-ee8e-43d1-9790-cd7b722923ae.png)
 
 ![image](https://user-images.githubusercontent.com/32308526/197410171-ae36131d-7ad7-41b7-b1d7-40806231a2fd.png)
+
+# User Interaction
+
+## Message Replies
+![image](https://user-images.githubusercontent.com/103500947/197420138-de366351-9a2d-4bdf-9674-bbaa90922b8c.png)
+
+## Joining Contents
+![image](https://user-images.githubusercontent.com/103500947/197420162-870a33c8-0c89-4307-9045-837b4000eb2c.png)
+
+## Glossary and Annotations
+![image](https://user-images.githubusercontent.com/103500947/197420180-47697e56-0b18-433d-b826-94c74e02c756.png)
+
