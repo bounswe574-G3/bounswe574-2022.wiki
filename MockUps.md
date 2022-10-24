@@ -30,3 +30,15 @@
 # Mockup for activity stream
 ## Stream:
 ![mockupforactivitystream](https://user-images.githubusercontent.com/115422731/197561283-3047d811-5572-4115-8175-e8344d422f86.PNG)
+
+# Mockup For Quizzes 
+
+<img width="537" alt="Ekran Resmi 2022-10-16 22 28 56" src="https://user-images.githubusercontent.com/71133722/197568676-daba8782-7e71-4dda-9fe4-6cecbe60aad7.png">
+
+<img width="585" alt="Ekran Resmi 2022-10-16 22 29 16" src="https://user-images.githubusercontent.com/71133722/197568774-ff727364-ef10-4b58-a888-5ee1f1143516.png">
+
+<img width="568" alt="Ekran Resmi 2022-10-16 22 29 31" src="https://user-images.githubusercontent.com/71133722/197568812-a4530dd9-6c11-4abb-934f-798e8a353e92.png">
+
+<img width="547" alt="Ekran Resmi 2022-10-16 22 29 44" src="https://user-images.githubusercontent.com/71133722/197568845-26f60bf8-88be-4d7d-bca5-337393cfb31c.png">
+
+
