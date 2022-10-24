@@ -3,7 +3,7 @@ Activity Streams is a standard prepared for expressing human behaviors or action
 [Source](https://www.w3.org/TR/activitystreams-core/)
 
 ## Basic Example
-Mustafa recorded a new video on “financila inclusion".  This sentence would be represented as follows;
+Mustafa recorded a new video on “financial inclusion".  This sentence would be represented as follows;
 * Actor: Mustafa Yıldız
 * Verb: Record
 * Object: Financial Inclusion
