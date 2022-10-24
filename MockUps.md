@@ -27,3 +27,6 @@
 ## Glossary and Annotations
 ![image](https://user-images.githubusercontent.com/103500947/197420180-47697e56-0b18-433d-b826-94c74e02c756.png)
 
+# Mockup for activity stream
+## Stream:
+![mockupforactivitystream](https://user-images.githubusercontent.com/115422731/197561283-3047d811-5572-4115-8175-e8344d422f86.PNG)
