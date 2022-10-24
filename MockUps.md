@@ -41,4 +41,6 @@
 
 <img width="547" alt="Ekran Resmi 2022-10-16 22 29 44" src="https://user-images.githubusercontent.com/71133722/197568845-26f60bf8-88be-4d7d-bca5-337393cfb31c.png">
 
+# Mockup For Badges on Avatars
+<img width="1038" alt="Ekran Resmi 2022-10-24 19 41 11" src="https://user-images.githubusercontent.com/102995689/197581258-bd81cc2d-84e2-49ec-b6ed-c13740eeab3e.png">
 
