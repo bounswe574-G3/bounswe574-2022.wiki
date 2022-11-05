@@ -15,9 +15,9 @@ In general, the following requirements are provided. Completion statuses are ind
 * System shall record the membership information, sign-in and sign-out times and unsuccessful sign-in attempts (incompleted, logging information will be added).
    * Password shall satisfy the following conditions;
    * password can’t be too similar to other personal information.
-** password must contain at least 8 characters.
-** password can’t be a commonly used password.
-** password can’t be entirely numeric.
+   * password must contain at least 8 characters.
+   * password can’t be a commonly used password.
+   * password can’t be entirely numeric.
 
 # User Account (Completed - except for the details related to the rating issues, these issues were in the first milestone and removed in here.)
 * When user signs in, system shall display edit profile and change password buttons to the registered user at side bar. 
