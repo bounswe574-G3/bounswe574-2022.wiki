@@ -65,4 +65,4 @@ In general, the following requirements are provided. Completion statuses are ind
 * A members of the spaces shall attach any document, video or audio files to the attachment part of a space. 
 * When a creator or a member of a specific space clicks the attachment in the learning steps, system shall display the content of this attachment.
 
-
+# Blackboard (Incomplete - these issues were in the first milestone and removed in here.)
