@@ -13,8 +13,8 @@ In general, the following requirements are provided. Completion statuses are ind
 * User shall edit its profile by changing or adding name, surname or email field.
 * User shall change its password by filling old password, new password and confirm password fields.
 * System shall record the membership information, sign-in and sign-out times and unsuccessful sign-in attempts (incompleted, logging information will be added).
-** Password shall satisfy the following conditions;
-** password can’t be too similar to other personal information.
+   * Password shall satisfy the following conditions;
+   * password can’t be too similar to other personal information.
 ** password must contain at least 8 characters.
 ** password can’t be a commonly used password.
 ** password can’t be entirely numeric.
