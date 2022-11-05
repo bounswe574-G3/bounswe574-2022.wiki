@@ -32,15 +32,37 @@ In general, the following requirements are provided. Completion statuses are ind
 # Roles (Partial Completed, lack of invitation issues, these issues were in the first milestone and removed in here.) 
 * User that creates the space shall be the creator.
 * User that is selected by the creator while creating the space is the member of the space.
-** Space creator shall have the following right for the space that she/he creates.
-** Removing space member out of the space
-** Adding new space member(s) to the space
-** Update the space content and title
-** Delete the space
+   * Space creator shall have the following right for the space that she/he creates.
+   * Removing space member out of the space
+   * Adding new space member(s) to the space
+   * Update the space content and title
+   * Delete the space
 * Space members shall have the following right in his/her participated space.
-** Asking questions, (incompleted, will be added) 
-** Answering the questions (incompleted, will be added)
-** Sending messages 
-** Glossary (incompleted, will be added)
+   * Asking questions, (incompleted, will be added) 
+   * Answering the questions (incompleted, will be added)
+   * Sending messages 
+   * Glossary (incompleted, will be added)
+
+# Spaces (Completed with some differences, lack of invitation module, space members are predetermined by the creator and creator creates the spaces with predefined users/members )
+## Creating the space: 
+* Number of space members shall be between 2-9. (incompleted, will not add)
+* When users provide following fields, system shall create a co-learning space with a new number adding one to last created space number.
+   * Content (Required): No character limitation.
+   * Title (Required): This field shall have maximum 50 characters
+   * Members: Registered users are displayed in this field.
+## Adding Learning Steps
+* When a space member or creator provide following fields in a specific space that he/she is a member of or creator, system shall add a learning step with a new number adding one to last created step.
+   * Content (Required): This field shall have maximum 50o characters
+   * Title (Required): This field shall have maximum 50 characters
+   * Attachment (Required): Registered users shall view this field.
+## Sending Message
+* When a space member or creator provide following fields in a specific space that he/she is a member of or creator, system shall send a message within this specific space.
+   * Member Space (Required): Title of the specific space
+   * Message (Required): Message content
+## Co-learning: 
+* Members and the creator of the spaces shall write instant messages in the spaces that are member or creator.
+* A members of the spaces shall comment on the other members’ instant messages in a spaces. (incompleted, will be added)
+* A members of the spaces shall attach any document, video or audio files to the attachment part of a space. 
+* When a creator or a member of a specific space clicks the attachment in the learning steps, system shall display the content of this attachment.
 
 
