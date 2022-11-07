@@ -6,9 +6,14 @@
 
 ![Copy of Blank diagram (1)](https://user-images.githubusercontent.com/32308526/200356060-8711aaf3-3b8a-4689-9807-1efd4531a866.png)
 
+# Class Diagram for  Content Relations
+
+![Copy of UML class](https://user-images.githubusercontent.com/32308526/200398775-48f83b71-4c85-4e91-a6f5-04a1f80e5d92.png)
+
 # Sequence Diagram for  Content Relations
 
-![Sequence diagram (13)](https://user-images.githubusercontent.com/32308526/200356295-f94b7788-31d2-436f-811c-1da516a2a1b8.png)
+![Sequence diagram (16)](https://user-images.githubusercontent.com/32308526/200398798-ce652251-1174-4a41-93ce-e84391e605ae.png)
+
 
 # Use Case for Quiz Pages
 
