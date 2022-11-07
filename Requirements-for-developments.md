@@ -33,4 +33,13 @@
 * The system shall create activity streams with an actor, an object, a verb and a target.
 * The system shall display the activity streams in co-learning spaces.
 
+# Requirements for Content Relations
+* System shall display content relations graph in learning space.
+* User shall add topic and prerequisite relation.
+* User shall edit topic and prerequisite relation.
+* User shall delete topic and prerequisite relation.
+* User shall add text annotation to node.
+* System shall display users text annotations.
+
+
 
