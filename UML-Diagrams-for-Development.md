@@ -8,12 +8,17 @@
 
 # Class Diagram for  Content Relations
 
-![Copy of UML class](https://user-images.githubusercontent.com/32308526/200398775-48f83b71-4c85-4e91-a6f5-04a1f80e5d92.png)
+![Copy of UML class (1)](https://user-images.githubusercontent.com/32308526/200403611-e8c20dff-3878-4815-8dc6-1a2840c51ba9.png)
+
+
+-images.githubusercontent.com/32308526/200398775-48f83b71-4c85-4e91-a6f5-04a1f80e5d92.png)
 
 # Sequence Diagram for  Content Relations
-
+## Get Content Relations
 ![Sequence diagram (16)](https://user-images.githubusercontent.com/32308526/200398798-ce652251-1174-4a41-93ce-e84391e605ae.png)
 
+## Add Content Relations
+![Blank diagram (17)](https://user-images.githubusercontent.com/32308526/200403667-69f46490-31a5-432b-89a1-d1065b539ee0.png)
 
 # Use Case for Quiz Pages
 
