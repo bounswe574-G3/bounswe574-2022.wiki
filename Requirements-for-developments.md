@@ -22,11 +22,15 @@
 * Users shall be able to attempt a quiz.
 * Users shall be able to view other subject related quizzes as annonation. 
 
-
-
 # Requirements for Annotation
 * Members and the creator of the spaces shall add annotations to the words by double clicking into that word.
 * When a creator or a member of a specific space double clicks a word, system shall display a window in which creator of the annotation shall be able to write the content of that annotation.
 * When an annotation added to a word, members of the platform shall be able to display the content, creator, time of that annotation.
 * Annotations shall be visible to all co-learning space members when a member put the cursor into the annotated word.
+
+# Requirements for Activity Streams
+* The system shall generate activity streams based on users' actions in the website.
+* The system shall create activity streams with an actor, an object, a verb and a target.
+* The system shall display the activity streams in co-learning spaces.
+
 
