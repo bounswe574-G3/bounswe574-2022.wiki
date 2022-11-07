@@ -14,6 +14,16 @@
 * Members and the creator of the spaces shall be able to reply to the messages in the discussion board.
 * Members and the creator of the spaces shall be able to reply to the replied messages in the discussion board.
 
+# Requirements for Quiz Pages
+* Users shall be able to create quizzes.
+* Users shall be able to view the results of their taken quizzes.
+* Users shall be able to view how many other users completed the quizzes that are created by them.
+* Users shall be able to search for a quiz by the name of the quiz.
+* Users shall be able to attempt a quiz.
+* Users shall be able to view other subject related quizzes as annonation. 
+
+
+
 # Requirements for Annotation
 * Members and the creator of the spaces shall add annotations to the words by double clicking into that word.
 * When a creator or a member of a specific space double clicks a word, system shall display a window in which creator of the annotation shall be able to write the content of that annotation.
