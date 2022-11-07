@@ -4,3 +4,19 @@
 * Admins of a space shall be able to select the number of badge levels for each category of badges
 * System shall let admins to upload icon image for each category of badges
 * Admins shall select for each badge category the 
+
+# Requirements for Glossary
+* Content of the glossary shall only be displayed by the co-learning platform members.
+* Members and the creator of the spaces shall define the terms related to the space content and edit them.
+* The mentioned steps of each term shall be indicated by members or the creator of the spaces.
+
+# Requirements for Replying to Discussion Board Messages
+* Members and the creator of the spaces shall be able to reply to the messages in the discussion board.
+* Members and the creator of the spaces shall be able to reply to the replied messages in the discussion board.
+
+# Requirements for Annotation
+* Members and the creator of the spaces shall add annotations to the words by double clicking into that word.
+* When a creator or a member of a specific space double clicks a word, system shall display a window in which creator of the annotation shall be able to write the content of that annotation.
+* When an annotation added to a word, members of the platform shall be able to display the content, creator, time of that annotation.
+* Annotations shall be visible to all co-learning space members when a member put the cursor into the annotated word.
+
