@@ -3,7 +3,7 @@
 * Admins of a space shall be able to select the number of badge categories that are going to be used in the space
 * Admins of a space shall be able to select the number of badge levels for each category of badges
 * System shall let admins to upload icon image for each category of badges
-* Admins shall select for each badge category the 
+* Admins shall select for each badge category the type of allocation of badge level. Badge level shall be optional for users to allocate themselves or there will be a determination system based on a parameter like rating from other users
 # Requirements for Glossary
 * Content of the glossary shall only be displayed by the co-learning platform members.
 * Members and the creator of the spaces shall define the terms related to the space content and edit them.
