@@ -9,3 +9,7 @@
 # Sequence Diagram for  Content Relations
 
 ![Sequence diagram (13)](https://user-images.githubusercontent.com/32308526/200356295-f94b7788-31d2-436f-811c-1da516a2a1b8.png)
+
+# Use Case for Quiz Pages
+
+![Use Case Diagram (2)](https://user-images.githubusercontent.com/71133722/200360249-0796c1eb-577a-4364-b170-1d15370d978f.jpg)
