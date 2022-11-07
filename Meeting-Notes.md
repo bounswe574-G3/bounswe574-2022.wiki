@@ -36,3 +36,16 @@ The following issues were discussed and resolved at the meeting.
 Next Actions:
 
 > 1. The requirement list will be prepared according to the scenarios and mockups. 
+
+# Meeting Note - 4 
+
+The following issues were discussed and resolved at the meeting.
+> 1. Each group member will finish the requirements specification lists for their part of the development and add them to the wikis.
+> 2. Each group member will prepare the necessary UML diagrams and a wiki page will be created for documenting these diagrams.
+> 3. Annotations are going to be handled after each member goes through code review and development phases.
+> 4. Deployment will be carried after the developments.
+
+
+Next Actions:
+
+> 1. Members are going to complete code reviews and start to work on development and implementation
