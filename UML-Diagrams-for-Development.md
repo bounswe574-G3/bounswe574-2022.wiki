@@ -23,3 +23,6 @@
 # Use Case for Quiz Pages
 
 ![Use Case Diagram (2)](https://user-images.githubusercontent.com/71133722/200360249-0796c1eb-577a-4364-b170-1d15370d978f.jpg)
+
+# Use Case for Activity Stream
+![use-case drawio](https://user-images.githubusercontent.com/115422731/201681860-ed930f65-71e1-463c-b52b-5af6732e007b.png)
