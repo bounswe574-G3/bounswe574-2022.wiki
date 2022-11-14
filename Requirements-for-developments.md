@@ -16,13 +16,14 @@
 
 # 4.Requirements for Quiz Pages
 4.1 Users shall be able to create quizzes.  
-4.2 Quizzes shall have a question and multiple choice answers.   
-4.3 User shall be able to select the number of the multiple choices and the right answer among them.  
-4.4 Users shall be able to view the results of their taken quizzes.  
-4.4 Users shall be able to view how many other users completed the quizzes that are created by them.  
-4.5 Users shall be able to search for a quiz by the name of the quiz.  
-4.6 Users shall be able to attempt a quiz.  
-4.7 Users shall be able to view other subject related quizzes as annonation.  
+4.2 Quizzes shall have a question text and multiple choice answers.   
+4.3 User shall be able to write the multiple choice texts and select the right answer among them.  
+4.4 User shall be able to create a maximum of 5 choices per questions.  
+4.5 Users shall be able to view the results of their taken quizzes.  
+4.6 Users shall be able to view how many other users completed the quizzes that are created by them.  
+4.7 Users shall be able to search for a quiz by the name of the quiz.  
+4.8 Users shall be able to attempt a quiz.  
+4.9 Users shall be able to view other subject related quizzes as annonation.  
 
 # 5.Requirements for Annotation
 5.1 Members and the creator of the spaces shall add annotations to the words by double clicking into that word.  
