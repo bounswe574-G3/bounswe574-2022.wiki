@@ -28,3 +28,8 @@
 
 # Use Case for Activity Stream
 ![use-case drawio](https://user-images.githubusercontent.com/115422731/201681860-ed930f65-71e1-463c-b52b-5af6732e007b.png)
+
+
+# UML Diagrams for Badges
+## Use Case Diagram for including badges in space creation
+![image](https://user-images.githubusercontent.com/102995689/201699942-712e9013-320c-412b-893f-d2a37d8ef724.png)
