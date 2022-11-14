@@ -2,7 +2,7 @@
 
 ![573_Use Case2 (1)](https://user-images.githubusercontent.com/103500947/200339419-eb91f141-dd14-417d-b569-74a49641746a.jpg)
 ![574 Class Diagram](https://user-images.githubusercontent.com/103500947/201695845-050db534-55e8-498a-941a-15257b13c6a4.jpg)
-![SWE574_Sequence](https://user-images.githubusercontent.com/103500947/201695914-7b5a8dbe-38c7-483c-a73a-33d34a8532db.jpg)
+![SWE574_Sequence (1)](https://user-images.githubusercontent.com/103500947/201696458-29616d19-fc82-4968-b1e1-83949674c844.jpg)
 
 # Use Case Diagram for  Content Relations
 
