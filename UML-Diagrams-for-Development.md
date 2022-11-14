@@ -33,3 +33,5 @@
 # UML Diagrams for Badges
 ## Use Case Diagram for including badges in space creation
 ![image](https://user-images.githubusercontent.com/102995689/201699942-712e9013-320c-412b-893f-d2a37d8ef724.png)
+## Use Case Diagram for assignment of badges to space members
+![image](https://user-images.githubusercontent.com/102995689/201702766-24bf4180-a1d4-4a2b-9f71-493e711b5a1a.png)
