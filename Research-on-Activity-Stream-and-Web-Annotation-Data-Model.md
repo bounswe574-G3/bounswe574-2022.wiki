@@ -106,3 +106,20 @@ Alice has written a post that makes a comment about a particular web page. Her c
 `}`
 [Source](https://www.w3.org/TR/annotation-model/)
 
+## Various Links and Resources
+
+1) Hypothesis, annotation python libraries
+- [https://web.hypothes.is/tools-plug-ins-and-integrations]()
+- [https://github.com/judell/Hypothesis]()
+- [https://github.com/kshaffer/pypothesis]()
+2) Articles
+- [https://medium.com/@atakanguney94/the-standardization-of-annotations-3c9a5115f5fe]()
+3) Videos
+- [https://www.youtube.com/watch?v=rj_mCLOLOCw]()
+- [https://www.youtube.com/watch?v=87h0nYi-i9o]()
+- [https://www.youtube.com/watch?v=YE4BYKvPQrs]()
+- [https://www.youtube.com/watch?v=bR0TxJV6Cpc]()
+4) Working Groups
+- [https://web.hypothes.is/]()
+- [https://annotator.apache.org/]()
+- [http://annotatorjs.org/]()
