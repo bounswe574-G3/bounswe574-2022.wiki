@@ -15,7 +15,7 @@
 3.2 Members and the creator of the spaces shall be able to reply to the replied messages in the discussion board.  
 
 # 4.Requirements for Quiz Pages
-4.1 Users shall be able to create quizzes. 
+4.1 Users shall be able to create quizzes.  
 4.2 Quizzes shall have a question and multiple choice answers.   
 4.3 User shall be able to select the number of the multiple choices and the right answer among them.  
 4.4 Users shall be able to view the results of their taken quizzes.  
