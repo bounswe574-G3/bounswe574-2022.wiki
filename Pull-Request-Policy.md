@@ -5,6 +5,9 @@
 
 
 # Rules About Pull Requests
+* Each group member will create diffrent branch at https://github.com/bounswe574-G3/swe573_2022_repo.
+* Group members will first push the work they have done in their local branches to these branches, 
+* Then the merge process with the main branch will be executed with the consensus of the group members.
 
 ## Creating Pull Request
 * Keep small
